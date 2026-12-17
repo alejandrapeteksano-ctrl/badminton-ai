@@ -31,7 +31,7 @@ def label(score,partial):
 def plan(data,duration):
     """Use the next observed serve only across an uninterrupted same-game boundary."""
     pad=CFG['padding']
-    if pad!=2: raise ValueError('Full-match mode requires 2 seconds of padding')
+    if pad!=0.5: raise ValueError('Full-match mode requires 0.5 seconds of padding')
     rows=data['rallies']
     if not rows: raise ValueError('No rallies')
     result=[]
